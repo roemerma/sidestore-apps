@@ -1,5 +1,4 @@
-
-name: Update MovieBoxPro SideStore Source
+name: Update MovieBoxPro Source
 
 on:
   schedule:
