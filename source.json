@@ -1,0 +1,16 @@
+{
+  "name": "Moviebox Pro SideStore Source",
+  "identifier": "com.ashketchup.sidestore-source",
+  "apps": [
+    {
+      "name": "MovieBoxPro",
+      "bundleIdentifier": "com.movieboxpro.app",
+      "developerName": "MovieBoxPro",
+      "version": "0.0.0",
+      "versionDate": "2026-01-01T00:00:00Z",
+      "downloadURL": "",
+      "size": 0,
+      "localizedDescription": "Auto-updated MovieBoxPro IPA source."
+    }
+  ]
+}
