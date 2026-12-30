@@ -9,10 +9,10 @@
       "localizedDescription": "Auto-updated MovieBoxPro IPA.",
       "versions": [
         {
-          "version": "26.1224.20",
-          "date": "2026-12-24T19:09:13Z",
+          "version": "26.1230.20",
+          "date": "2026-12-30T23:24:59Z",
           "downloadURL": "https://github.com/roemerma/sidestore-apps/releases/download/latest/MovieBoxPro.ipa",
-          "size": 42115122
+          "size": 40635310
         }
       ]
     },
@@ -23,10 +23,10 @@
       "localizedDescription": "Auto-updated EeveeSpotifyReincarnated prebuilt IPA.",
       "versions": [
         {
-          "version": "9.2.10-ddda486",
-          "date": "2026-12-24T19:09:14Z",
+          "version": "9.2.10-ce3274c",
+          "date": "2026-12-30T23:25:00Z",
           "downloadURL": "https://github.com/roemerma/sidestore-apps/releases/download/latest/EeveeSpotify.ipa",
-          "size": 138467927
+          "size": 138611536
         }
       ]
     },
@@ -37,10 +37,10 @@
       "localizedDescription": "Auto-updated NuvioMobile-Enhanced IPA.",
       "versions": [
         {
-          "version": "1.1.0-beta.13",
-          "date": "2026-12-29T19:49:41Z",
+          "version": "1.1.0",
+          "date": "2026-12-30T23:25:01Z",
           "downloadURL": "https://github.com/roemerma/sidestore-apps/releases/download/latest/NuvioEnhanced.ipa",
-          "size": 101716701
+          "size": 101770669
         }
       ]
     }
